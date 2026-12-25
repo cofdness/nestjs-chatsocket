@@ -1759,14 +1759,13 @@
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
-"@nestjs/apollo@^14.2.2":
-  version "14.2.2"
-  resolved "https://registry.yarnpkg.com/@nestjs/apollo/-/apollo-14.2.2.tgz#bc79bb769d196b8b55b24ed12c1f8b17c951a93b"
-  integrity sha512-qin1ZqWa2Kz6QhdzXU2psJ4Vgfi5+VcQLGitFlbihNYrOoCk4nsqjWLqRYFiVC1Fw5NkmuIAESWeTyCH4WnpRA==
+"@nestjs/apollo@^14.3.0":
+  version "14.3.0"
+  resolved "https://registry.yarnpkg.com/@nestjs/apollo/-/apollo-14.3.0.tgz#3e6644f813059765195117b92065e56884376ac6"
+  integrity sha512-FGbddfZNQ8G4DgP5FZEgoS+WDxwqBzTghOyDG4cwoQpGmBhJKeBIMkufkKea+MxlFIdvZ8m0xjLi2Ru9x1sRWA==
   dependencies:
     iterall "1.3.0"
-    lodash.omit "4.18.0"
-    tslib "2.8.1"
+    tslib "2.9.1"
 
 "@nestjs/cli@^12.0.15":
   version "12.0.15"
@@ -7301,11 +7300,6 @@ lodash.mergewith@^4.6.2:
   version "4.6.2"
   resolved "https://registry.yarnpkg.com/lodash.mergewith/-/lodash.mergewith-4.6.2.tgz#617121f89ac55f59047c7aec1ccd6654c6590f55"
   integrity sha512-GK3g5RPZWTRSeLSpgP8Xhra+pnjBC56q9FZYe1d5RN3TJ35dbkGy3YqBSMbyCrlbi+CM9Z3Jk5yTL7RCsqboyQ==
-
-lodash.omit@4.18.0:
-  version "4.18.0"
-  resolved "https://registry.yarnpkg.com/lodash.omit/-/lodash.omit-4.18.0.tgz#d16d96a68db2c803c45da9450fdac953c59a1858"
-  integrity sha512-hZXIupXdHtocTnvIJ2aCd2vxKYtxex6gbiGuPvgBRnFQO9yu3AtmDAbVuCXcSsQx3INo/1g71OktlFFA/ES8Xg==
 
 lodash.once@^4.0.0, lodash.once@^4.1.1:
   version "4.1.1"
